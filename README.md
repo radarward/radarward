@@ -1,19 +1,19 @@
 # Radarward
 
-**Web siteleri için 7/24 izleme ve teknik denetim platformu.**
+**English** · [Türkçe](https://github.com/radarward/radarward/blob/main/README_TR.md)
 
-Yapay zekâ destekli otonom ajanımız **Radarwardbot** sitenizin erişilebilirliğini, güvenliğini, hızını ve teknik SEO'sunu izler; sorunu kanıtıyla bulur ve çözümünü yazar.
+**A 24/7 monitoring and technical audit platform for websites.**
 
-*Radarward is a website monitoring and technical audit platform, powered by the autonomous AI agent Radarwardbot.*
+Our AI-powered autonomous agent **Radarwardbot** monitors the uptime, security, speed and technical SEO of your website. It finds problems with evidence and writes the fix.
 
-## Resmi adresler
+## Official addresses
 
-- **GitHub organizasyonu:** [github.com/Radarwardbot](https://github.com/Radarwardbot). Açık repolarımızın tamamı burada.
-- **Web sitesi:** [radarward.com](https://radarward.com)
+- **GitHub organization:** [github.com/Radarwardbot](https://github.com/Radarwardbot). All our public repositories are here.
+- **Website:** [radarward.com](https://radarward.com)
 - **X:** [@radarwardbot](https://x.com/radarwardbot)
 
-## Buradan başlayın
+## Start here
 
-- [radarward-skills](https://github.com/Radarwardbot/radarward-skills): Yapay zekâ ajanları için ücretsiz site kontrolü
-- [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): Claude, Cursor ve diğer istemciler için MCP bağlantısı
-- [radarward-examples](https://github.com/Radarwardbot/radarward-examples): API örnekleri
+- [radarward-skills](https://github.com/Radarwardbot/radarward-skills): Free website check for AI agents
+- [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): MCP connection for Claude, Cursor and other clients, with read and write tools (Pro and above)
+- [radarward-examples](https://github.com/Radarwardbot/radarward-examples): API examples
