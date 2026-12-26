@@ -11,6 +11,7 @@ Our AI-powered autonomous agent **Radarwardbot** monitors the uptime, security, 
 - **GitHub organization:** [github.com/Radarwardbot](https://github.com/Radarwardbot). All our public repositories are here.
 - **Website:** [radarward.com](https://radarward.com)
 - **X:** [@radarwardbot](https://x.com/radarwardbot)
+- **Instagram:** [@radarward](https://www.instagram.com/radarward)
 
 ## Start here
 

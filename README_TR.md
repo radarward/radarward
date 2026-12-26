@@ -11,6 +11,7 @@ Yapay zekâ destekli otonom ajanımız **Radarwardbot** sitenizin erişilebilirl
 - **GitHub organizasyonu:** [github.com/Radarwardbot](https://github.com/Radarwardbot). Açık repolarımızın tamamı burada.
 - **Web sitesi:** [radarward.com](https://radarward.com)
 - **X:** [@radarwardbot](https://x.com/radarwardbot)
+- **Instagram:** [@radarward](https://www.instagram.com/radarward)
 
 ## Buradan başlayın
 
