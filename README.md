@@ -1,10 +1,18 @@
 # Radarward
 
-**English** · [Türkçe](https://github.com/radarward/radarward/blob/main/README_TR.md)
+**Monitor. Protect. Grow.** Your 24/7 AI agent for SEO, uptime and security.
 
-**A 24/7 monitoring and technical audit platform for websites.**
+[Radarward](https://radarward.com) is an AI website monitoring agent. The agent, **Radarwardbot**, watches technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
 
-Our AI-powered autonomous agent **Radarwardbot** monitors the uptime, security, speed and technical SEO of your website. It finds problems with evidence and writes the fix.
+## Start here
+
+- [radarward](https://github.com/Radarwardbot/radarward): Documentation, roadmap and feedback
+- [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): Hosted MCP server for Claude, Cursor and other AI assistants. Connect by signing in with your Radarward account; no key needed
+- [radarward-cli](https://github.com/Radarwardbot/radarward-cli): Open-source command-line tool for a one-time website check
+- [radarward-action](https://github.com/Radarwardbot/radarward-action): GitHub Action that runs the same check after each deploy. On [GitHub Marketplace](https://github.com/marketplace/actions/radarward-site-check)
+- [radarward-skills](https://github.com/Radarwardbot/radarward-skills): Website check skill for Claude Code, Cursor and Codex
+- [radarward-examples](https://github.com/Radarwardbot/radarward-examples): curl, Node.js, Python and GitHub Actions examples for the free check API
+- [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring): Curated tools for uptime, technical SEO, security and AI search
 
 ## Official addresses
 
@@ -12,11 +20,3 @@ Our AI-powered autonomous agent **Radarwardbot** monitors the uptime, security, 
 - **Website:** [radarward.com](https://radarward.com)
 - **X:** [@radarwardbot](https://x.com/radarwardbot)
 - **Instagram:** [@radarward](https://www.instagram.com/radarward)
-
-## Start here
-
-- [radarward-skills](https://github.com/Radarwardbot/radarward-skills): Free website check for AI agents
-- [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): MCP connection for Claude, Cursor and other clients, with read and write tools (Pro and above)
-- [radarward-examples](https://github.com/Radarwardbot/radarward-examples): API examples
-- [radarward-check](https://github.com/Radarwardbot/radarward-check): Free open-source command-line tool and GitHub Action for a one-time website check
-- [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring): Curated list of tools and resources for technical SEO and website monitoring
