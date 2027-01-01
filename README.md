@@ -8,7 +8,7 @@
 
 - [radarward](https://github.com/Radarwardbot/radarward): Documentation, roadmap and feedback
 - [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp): Hosted MCP server for Claude, Cursor and other AI assistants. Connect by signing in with your Radarward account; no key needed
-- [radarward-cli](https://github.com/Radarwardbot/radarward-cli): Open-source command-line tool for a one-time website check
+- [radarward-cli](https://github.com/Radarwardbot/radarward-cli): Open-source command-line tool for a one-time website check. Run `npx radarward example.com`
 - [radarward-action](https://github.com/Radarwardbot/radarward-action): GitHub Action that runs the same check after each deploy. On [GitHub Marketplace](https://github.com/marketplace/actions/radarward-site-check)
 - [radarward-skills](https://github.com/Radarwardbot/radarward-skills): Website check skill for Claude Code, Cursor and Codex
 - [radarward-examples](https://github.com/Radarwardbot/radarward-examples): curl, Node.js, Python and GitHub Actions examples for the free check API
